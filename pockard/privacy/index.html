@@ -29,14 +29,14 @@
   <div class="wrap narrow">
     <p class="crumb"><a href="/">Glintstack</a> / <a href="/#pockard">Pockard</a> / Privacy policy</p>
     <h1>Pockard Privacy Policy</h1>
-    <p class="meta">Effective 13 October 2026 · Applies to the Pockard app for Android and iOS</p>
+    <p class="meta">Effective 11 November 2026 · Applies to the Pockard app for Android and iOS</p>
 
     <div class="summary">
       <span class="hand">the short version</span>
       <ul>
         <li><strong>No account is needed.</strong> If you never sign in, your cards stay on your phone and nothing about you is sent to us.</li>
         <li><strong>Your card numbers and notes are encrypted.</strong> On your phone, and before they ever reach our servers. We can't read them.</li>
-        <li><strong>No analytics, no ads, no tracking.</strong> We don't sell or share your data with anyone.</li>
+        <li><strong>No ads, no tracking, and no analytics of our own.</strong> We don't sell or share your data with anyone. The scanning tool Pockard uses, Google's ML Kit, sends Google technical details about how scans run (section 5).</li>
         <li><strong>You can export or delete everything</strong>, at any time, from inside the app.</li>
       </ul>
     </div>
@@ -55,8 +55,9 @@
     </ul>
     <h3>Camera, photos and biometrics</h3>
     <ul>
-      <li><strong>Camera.</strong> Pockard uses the camera only to scan a card's barcode. Scanning happens entirely on your phone. Camera images aren't saved or uploaded.</li>
-      <li><strong>Photos.</strong> If you add a card from a photo, you choose the image with your phone's photo picker. Pockard reads the barcode from it on your phone. The image isn't copied, stored or uploaded.</li>
+      <li><strong>Camera.</strong> Pockard uses the camera only to scan a card: it reads the barcode, and the store name printed on the card so it can suggest which retailer the card belongs to. This happens entirely on your phone. Camera images and the text read from them aren't saved or uploaded.</li>
+      <li><strong>Photos.</strong> If you add a card from a photo, you choose the image with your phone's photo picker. Pockard reads the barcode and the printed store name from it on your phone. The image isn't copied, stored or uploaded.</li>
+      <li><strong>Scanning technology.</strong> The reading is done by Google's ML Kit, which runs on your phone. It sends Google some technical information about how it runs (section 5).</li>
       <li><strong>Fingerprint / face unlock.</strong> Your phone's operating system handles this. Pockard only learns whether the check passed. We never receive any biometric data.</li>
     </ul>
 
@@ -89,10 +90,19 @@
 
     <h2>5. Technical information</h2>
     <p>When the app talks to our servers (only if you sign in), our hosting provider handles the usual technical details of each request: your IP address, the time, and the type of request. These are used to deliver the service, keep it secure and prevent abuse, such as by limiting how often a request can be made. They're kept in logs that are cleared routinely. We don't use them to build a profile of you.</p>
+    <h3>Scanning with Google ML Kit</h3>
+    <p>Pockard reads barcodes and the text printed on cards with ML Kit, a Google tool that runs on your phone. Whether or not you sign in, ML Kit sends Google technical information about how it runs:</p>
+    <ul>
+      <li>your phone's make, model and operating system version</li>
+      <li>Pockard's app name and version</li>
+      <li>a random identifier for this installation, which Google says isn't meant to identify you or your phone</li>
+      <li>how long scans take, the size and format of the images it processes, and any error codes</li>
+    </ul>
+    <p>Google uses this for diagnostics and usage analytics of ML Kit, encrypts it in transit, and says it doesn't pass it to third parties. Google's list of what is sent contains only technical details like these. It doesn't include camera images, card numbers or the text that was read. We don't receive this information.</p>
 
     <h2>6. What we never do</h2>
     <ul>
-      <li>We don't collect analytics or crash reports. Pockard contains no analytics SDK, no crash-reporting SDK and no advertising SDK.</li>
+      <li>We don't collect analytics or crash reports. Pockard contains no analytics SDK, no crash-reporting SDK and no advertising SDK. The only usage information that leaves your phone is ML Kit's technical data (section 5), which goes to Google, not to us.</li>
       <li>We don't access your location, contacts, call logs, SMS or browsing history.</li>
       <li>We don't sell, rent or trade your information, or use it for advertising.</li>
       <li>We don't store card numbers or notes unencrypted on our servers.</li>
@@ -105,6 +115,7 @@
       <li><strong>Consent</strong>: for creating your account and storing your cards in the cloud. You can withdraw it at any time by deleting your account.</li>
       <li><strong>To provide the service you asked for</strong>: backup, sync and sign-in.</li>
       <li><strong>Our legitimate interest</strong> in keeping the service secure and preventing abuse (section 5).</li>
+      <li><strong>Our legitimate interest</strong> in giving you reliable scanning on your phone without uploading your cards, which is why we use ML Kit (section 5).</li>
     </ul>
 
     <h2>8. Who else is involved</h2>
@@ -112,6 +123,7 @@
       <thead><tr><th>Provider</th><th>What they do</th><th>Where</th></tr></thead>
       <tbody>
         <tr><td>Supabase, Inc.</td><td>Hosts our database, sign-in and server functions, and sends the email sign-in links</td><td>Data stored in Zurich, Switzerland (Amazon Web Services)</td></tr>
+        <tr><td>Google LLC (ML Kit)</td><td>Reads barcodes and printed text on your phone, and receives the technical information in section 5</td><td>Google's servers, which may be outside South Africa</td></tr>
         <tr><td>Google or Apple</td><td>Confirms your identity, only if you choose to sign in with them</td><td>Under their own policies</td></tr>
         <tr><td>Google Play / Apple App Store</td><td>Distributes the app and updates</td><td>Under their own policies</td></tr>
       </tbody>
@@ -120,6 +132,7 @@
 
     <h2>9. Information stored outside South Africa</h2>
     <p>If you sign in, your account information is stored in Switzerland. POPIA (section 72) allows this transfer because Switzerland has data protection law that gives you comparable protection, and our hosting provider is contractually bound to protect your information. Your card numbers and notes are encrypted on your phone before they leave it, so they can't be read where they're stored, not even by us.</p>
+    <p>ML Kit's technical information (section 5) goes to Google, whose servers may be outside South Africa. Google processes it under its own terms and data protection commitments.</p>
 
     <h2>10. How we keep it safe</h2>
     <ul>
