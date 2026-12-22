@@ -29,7 +29,7 @@
   <div class="wrap narrow">
     <p class="crumb"><a href="/">Glintstack</a> / <a href="/#pockard">Pockard</a> / Privacy policy</p>
     <h1>Pockard Privacy Policy</h1>
-    <p class="meta">Effective 11 November 2026 · Applies to the Pockard app for Android and iOS</p>
+    <p class="meta">Effective 22 December 2026 · Applies to the Pockard app for Android and iOS</p>
 
     <div class="summary">
       <span class="hand">the short version</span>
@@ -77,6 +77,7 @@
     </table></div>
     <h3>How you sign in</h3>
     <p>You can sign in with a <strong>one-time link sent to your email</strong>, or with <strong>Google</strong> or <strong>Apple</strong>. If you use Google or Apple, that company confirms who you are and shares your email address with us. Their own privacy policies cover what they process. We never see your Google or Apple password.</p>
+    <p>The emails we send to sign you in or confirm your address are delivered by Resend, an email delivery service. Resend receives your email address and the content of the email, including the sign-in link. It never receives anything about your cards.</p>
     <p>Pockard is free. There are no in-app purchases and no subscriptions, and we hold no payment information of any kind.</p>
 
     <h2>4. Sharing a card</h2>
@@ -85,7 +86,7 @@
       <li>Shared cards aren't stored on our servers. The link itself carries the card.</li>
       <li><strong>Anyone who has the full link can add that card</strong>, including the number and notes. Share it only with people you trust.</li>
       <li>Once you've sent a link, it can't be recalled. Removing it from your share history in the app doesn't stop someone who already has it.</li>
-      <li>If someone opens the link in a web browser, the encrypted part may reach the web server for pockard.app. That server can't decrypt it.</li>
+      <li>If someone opens the link in a web browser, the encrypted part may reach the web server for pockard.app, which is run by Cloudflare. That server can't decrypt it.</li>
     </ul>
 
     <h2>5. Technical information</h2>
@@ -122,17 +123,21 @@
     <div class="table-wrap"><table>
       <thead><tr><th>Provider</th><th>What they do</th><th>Where</th></tr></thead>
       <tbody>
-        <tr><td>Supabase, Inc.</td><td>Hosts our database, sign-in and server functions, and sends the email sign-in links</td><td>Data stored in Zurich, Switzerland (Amazon Web Services)</td></tr>
+        <tr><td>Supabase, Inc.</td><td>Hosts our database, sign-in and server functions</td><td>Data stored in Zurich, Switzerland (Amazon Web Services)</td></tr>
+        <tr><td>Resend (Plus Five Five, Inc.)</td><td>Delivers our sign-in and confirmation emails, and receives your email address and the content of those emails</td><td>Data stored in the United States</td></tr>
+        <tr><td>Cloudflare, Inc.</td><td>Hosts our website, pockard.app. If you open a page or a shared link there, it receives your IP address and the address of the page</td><td>Cloudflare's servers, which may be outside South Africa</td></tr>
         <tr><td>Google LLC (ML Kit)</td><td>Reads barcodes and printed text on your phone, and receives the technical information in section 5</td><td>Google's servers, which may be outside South Africa</td></tr>
         <tr><td>Google or Apple</td><td>Confirms your identity, only if you choose to sign in with them</td><td>Under their own policies</td></tr>
         <tr><td>Google Play / Apple App Store</td><td>Distributes the app and updates</td><td>Under their own policies</td></tr>
       </tbody>
     </table></div>
-    <p>Supabase processes your information only on our instructions, under a data processing agreement.</p>
+    <p>Supabase processes your information only on our instructions, under a data processing agreement. Resend delivers our emails under a data processing agreement too.</p>
 
     <h2>9. Information stored outside South Africa</h2>
     <p>If you sign in, your account information is stored in Switzerland. POPIA (section 72) allows this transfer because Switzerland has data protection law that gives you comparable protection, and our hosting provider is contractually bound to protect your information. Your card numbers and notes are encrypted on your phone before they leave it, so they can't be read where they're stored, not even by us.</p>
+    <p>If you sign in by email, Resend stores your email address and the emails we send you in the United States. POPIA (section 72) allows this transfer because Resend is bound by an agreement that protects your information, and because we can't send you the sign-in link you asked for without it.</p>
     <p>ML Kit's technical information (section 5) goes to Google, whose servers may be outside South Africa. Google processes it under its own terms and data protection commitments.</p>
+    <p>If you visit pockard.app in a browser, Cloudflare handles the request, and its servers may be outside South Africa. For a shared link that includes the encrypted part, which Cloudflare can't read.</p>
 
     <h2>10. How we keep it safe</h2>
     <ul>
@@ -149,7 +154,8 @@
       <li><strong>Cards on your phone</strong>: until you delete them, use <em>Delete all my data</em>, or uninstall the app.</li>
       <li><strong>Your account, synced cards and backup</strong>: until you delete them or your account. We keep one backup per account, and each new backup replaces the last.</li>
       <li><strong>Deleted cards</strong>: when you delete a synced card, a small deletion marker with no card number is kept so your other devices remove it too. Markers are purged after 30 days.</li>
-      <li><strong>Account deletion</strong>: removes your account, email address, synced cards, backup, recovery key backup and consent record from our servers immediately and permanently.</li>
+      <li><strong>Sign-in emails</strong>: Resend says it keeps the emails it has sent, and the address each one went to, for 30 days.</li>
+      <li><strong>Account deletion</strong>: removes your account, email address, synced cards, backup, recovery key backup and consent record from our servers immediately and permanently. Sign-in emails already sent stay with Resend until its 30 days are up.</li>
     </ul>
 
     <h2>12. Your rights</h2>
